@@ -1,0 +1,251 @@
+.lisu-bosa-regular {
+    font-family: "Lisu Bosa", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+/*header (nav bar)*/
+
+.header {
+    width: 100vw;
+    height: 75px;
+    top: 0px;
+    background: #EF5B99;
+    background-size: 100%;
+    position: sticky;
+    z-index: 1000;
+}
+.headericons {
+    width: 180px;
+    height: 75px;
+    top: 0px;
+    background: #EF5B99;
+    position: sticky;
+    z-index: 1000;
+    left: 2000px;
+}
+
+.icon {
+    width: 70px;
+    height: 75px;
+    display: block;
+    float: left;
+    position: absolute;
+}
+
+.logo {
+    background: url("../images/logo.png")no-repeat center center;
+    background-size: 100%;
+    left: 40px;
+}
+
+.search {
+    background: url("../images/search.png")no-repeat center center;
+    background-size: 60%;
+}
+
+.cart {
+    background: url("../images/cart.png") no-repeat center center;
+    background-size: 60%;
+    left: 70px;
+}
+
+
+/*text*/
+
+.container {
+    width: 100vw;
+    height: 875px;
+    display: flex;
+    flex-direction: column;
+    background: #F4EEF9;
+    align-items: center;
+    overflow: hidden;
+}
+
+.body {
+    font-family: 'Lisu Bosa', serif;
+    font-weight: 400;
+    color:#39404B;
+    width: 1500px;
+    letter-spacing: .1px;
+    line-height: 30px;
+    margin-top: 20px;
+    margin-left: 50px;
+}
+
+
+.archive {
+    font-size: 55px;
+    font-weight: 600;
+    padding: 50px 0px 10px 150px;
+}
+
+.caption {
+    font-size: 30px;
+    font-weight: 50;
+    padding: 0px 0px 0px 150px;
+}
+
+.viewall {
+    font-family: 'Lisu Bosa', serif;
+    color:#39404B;
+    width: 300px;
+    letter-spacing: .1px;
+    line-height: 30px;
+    font-size: 30px;
+    font-weight: 50;
+    position: absolute;
+    top: 870px;
+    left: 47%;
+}
+
+.lineA {
+    height: 1.5px;
+    width: 1350px;
+    position: relative;
+    background: #39404B;
+    top: 10px;
+}
+
+.lineB {
+    height: 1.5px;
+    width: 250px;
+    position: absolute;
+    background: #39404B;
+    top: 860px;
+}
+
+.lineC {
+    height: 1.5px;
+    width: 250px;
+    position: absolute;
+    background: #39404B;
+    top: 910px;
+}
+
+
+/*content*/
+
+.programs {
+    width: 100vw;
+    height: 550px;
+    background: #EF5B99;
+    background-size: 100%;
+    position: relative;
+    top: 30px;
+    overflow-x: auto;
+    display: flex;
+}
+
+.program {
+    width: 400px;
+    height: 500px;
+    position: absolute;
+    z-index: 1;
+}
+
+
+.y2025 {
+    background: url("../images/2025.jpeg") no-repeat center center;
+    background-size: 85%;
+    top: 25px;
+}
+
+.line1 {
+    height: 450px;
+    width: 1.5px;
+    position: absolute;
+    background: #F4EEF9;
+    left: 400px;
+    top: 50px;
+}
+
+.y2024 {
+    background: url("../images/2024.jpeg") no-repeat center center;
+    background-size: 85%;
+    left: 400px;
+    top: 25px;
+}
+
+.line2 {
+    height: 450px;
+    width: 1.5px;
+    position: absolute;
+    background: #F4EEF9;
+    left: 800px;
+    top: 50px;
+}
+
+.y2023 {
+    background: url("../images/2023.jpeg") no-repeat center center;
+    background-size: 85%;
+    left: 800px;
+    top: 25px;
+}
+
+.line3 {
+    height: 450px;
+    width: 1.5px;
+    position: absolute;
+    background: #F4EEF9;
+    left: 1200px;
+    top: 50px;
+}
+
+.y2022 {
+    background: url("../images/2022.jpeg") no-repeat center center;
+    background-size: 85%;
+    left: 1200px;
+    top: 25px;
+}
+
+.line4 {
+    height: 450px;
+    width: 1.5px;
+    position: absolute;
+    background: #F4EEF9;
+    left: 1600px;
+    top: 50px;
+}
+
+.y2021 {
+    background: url("../images/2021.jpeg") no-repeat center center;
+    background-size: 85%;
+    left: 1600px;
+    top: 25px;
+}
+
+.line5 {
+    height: 450px;
+    width: 1.5px;
+    position: absolute;
+    background: #F4EEF9;
+    left: 2000px;
+    top: 50px;
+}
+
+.y2020 {
+    background: url("../images/2020.jpeg") no-repeat center center;
+    background-size: 85%;
+    left: 2000px;
+    top: 25px;
+}
+
+.line6 {
+    height: 450px;
+    width: 1.5px;
+    position: absolute;
+    background: #F4EEF9;
+    left: 2400px;
+    top: 50px;
+}
+
+.y2019 {
+    background: url("../images/2019.jpeg") no-repeat center center;
+    background-size: 85%;
+    left: 2400px;
+    top: 25px;
+}
